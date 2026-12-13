@@ -24,9 +24,15 @@ In Claude Code 2.1.275 or later, install the plugin directly from its GitHub rep
 
 The plugin uses three skills to find instruments, compare two to four models in the same category, and prepare a decision brief. Each comparison distinguishes documented support, configuration-dependent support, explicit incompatibility and unknowns. It includes the catalog date and links to the available sources. A missing specification remains an open question. Confirm the exact configuration, price, availability and warranty directly with the supplier. This plugin cannot place orders or send inquiries.
 
+## Take the comparison with you
+
+Open the Research-Devices comparison link in the answer to revisit the selected models, copy a shareable link, download a CSV or print to PDF. The catalog page shows the instruments, not your conversation or the purchasing memo. For a single model, follow its product link. Manufacturer references remain separate.
+
 ## Data and access
 
 The only remote service declared here is the [Research-Devices Catalog](https://mcp.research-devices.com/). Its registered Claude endpoint is `https://research-devices-catalog.nabe0930-tomonsai.workers.dev/mcp`. The read-only tools `search_devices` and `compare_devices` receive the minimum public product terms, model IDs, language, filters and requested specification fields needed for a lookup. Keep personal data, confidential project details and unpublished results out of queries. The plugin adds no hooks or local storage.
+
+Links to Research-Devices product and comparison pages use fixed, non-personal campaign labels so the site can count visits from this plugin. No chat text, account details or unique tracking IDs are added. You can ask for a clean link. The plugin does not open links automatically.
 
 The catalog does not persist search terms, comparison IDs or tool responses. It keeps daily aggregate usage counts. Cloudflare handles network information for delivery and security. Your AI provider handles conversations under its own policies. See the [catalog privacy policy](https://mcp.research-devices.com/privacy), [Cloudflare privacy policy](https://www.cloudflare.com/privacypolicy/) and [catalog terms](https://mcp.research-devices.com/terms).
 

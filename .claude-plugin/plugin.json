@@ -1,7 +1,7 @@
 {
   "name": "research-devices",
   "displayName": "Research-Devices",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Find lab instruments, compare published specifications across manufacturers, and prepare a purchasing shortlist with sources and open questions.",
   "author": {
     "name": "Research-Devices",

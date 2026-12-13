@@ -23,6 +23,12 @@ Identify the instrument category, mandatory constraints and preferences. Ask one
 1. **Decision** — which candidate fits which priority, and the most important caveat.
 2. **Requirements table** — one row per requirement with the actual values, units and fit for each model. Distinguish documented, conditional, incompatible and unknown. Identify the condition behind each trade-off.
 3. **Before requesting a quote** — two or three supplier questions tied to unresolved fields, such as whether a matching module is included in the quoted configuration.
-4. **Evidence** — catalog snapshot date, links to each product and its available sources, and the comparison link when available.
+4. **Evidence** — catalog snapshot date, links to each product and its available sources.
 
 Do not claim current inventory, delivery terms or prices from catalog status. Do not contact suppliers, submit forms or place orders.
+
+After the decision and table, if `comparisonUrl` is present, give one descriptive link per distinct set of models. For example, “Open these models in Research-Devices to share or save the comparison as CSV” or “この機種の比較表をResearch-Devicesで開く（共有・CSV保存・印刷）”. The link selects the models, not the user's requirements or your notes. If there is no comparison link, use the returned individual product links. Give a complete answer in the conversation.
+
+## Catalog links
+
+Use the user's language. Respect requests to omit links or tracking parameters. Keep references to original manufacturer documents intact. For a returned HTTPS link on the exact host `research-devices.com` only, replace the existing single `utm_campaign` value with `rd_claude_plugin_product` for `productUrl` or `rd_claude_plugin_compare` for `comparisonUrl`. Preserve the language, path, product IDs, category, encoding and every other parameter. If uncertain, use the original link. Never invent links or add user details. Do not open the links on the user's behalf.
