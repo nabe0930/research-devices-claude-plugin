@@ -17,5 +17,8 @@
     "procurement"
   ],
   "privacyPolicyUrl": "https://mcp.research-devices.com/privacy",
-  "icon": "./.claude-plugin/icon.png"
+  "icon": "./.claude-plugin/icon.png",
+  "documentationUrl": "https://mcp.research-devices.com/guide",
+  "termsOfServiceUrl": "https://mcp.research-devices.com/terms",
+  "supportUrl": "https://mcp.research-devices.com/support"
 }
