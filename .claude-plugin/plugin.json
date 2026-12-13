@@ -1,0 +1,21 @@
+{
+  "name": "research-devices",
+  "displayName": "Research-Devices",
+  "version": "1.0.0",
+  "description": "Find lab instruments, compare published specifications across manufacturers, and prepare a purchasing shortlist with sources and open questions.",
+  "author": {
+    "name": "Research-Devices",
+    "url": "https://research-devices.com/"
+  },
+  "homepage": "https://mcp.research-devices.com/guide",
+  "repository": "https://github.com/nabe0930/research-devices-claude-plugin",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "lab equipment",
+    "specifications",
+    "instrument comparison",
+    "procurement"
+  ],
+  "privacyPolicyUrl": "https://mcp.research-devices.com/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "research-devices-tools",
+  "owner": {
+    "name": "Research-Devices"
+  },
+  "plugins": [
+    {
+      "name": "research-devices",
+      "source": "./",
+      "description": "Find lab instruments, compare published specifications across manufacturers, and prepare a purchasing shortlist with sources and open questions."
+    }
+  ],
+  "metadata": {
+    "description": "Catalog search and instrument selection tools from Research-Devices."
+  }
+}

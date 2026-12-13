@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "research-devices-catalog": {
+      "type": "http",
+      "url": "https://research-devices-catalog.nabe0930-tomonsai.workers.dev/mcp"
+    }
+  }
+}
