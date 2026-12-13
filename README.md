@@ -4,13 +4,7 @@ Choose laboratory equipment using comparable specifications. Research-Devices tu
 
 ## Getting started
 
-Install the plugin in Claude and enable **Research-Devices Catalog** when prompted. Allow access to the two read-only tools for the task. No Research-Devices account, API key, local package or additional software is required. Ask in English, Japanese or Chinese. Some catalog values retain their original language.
-
-In Claude Code 2.1.275 or later, install the plugin directly from its GitHub repository.
-
-```text
-/plugin install research-devices --marketplace nabe0930/research-devices-claude-plugin
-```
+Add the plugin from the Claude directory and enable **Research-Devices Catalog** when prompted. Allow access to the two read-only tools for the task. No Research-Devices account, API key, local package or additional software is required. Ask in English, Japanese or Chinese. Some catalog values retain their original language.
 
 ## Try it
 
@@ -26,11 +20,11 @@ The plugin uses three skills to find instruments, compare two to four models in 
 
 ## Take the comparison with you
 
-Open the Research-Devices comparison link in the answer to revisit the selected models, copy a shareable link, download a CSV or print to PDF. The catalog page shows the instruments, not your conversation or the purchasing memo. For a single model, follow its product link. Manufacturer references remain separate.
+Open the Research-Devices comparison link in the answer to revisit the selected models, copy a shareable link, save a CSV or print to PDF. The catalog page shows the instruments, not your conversation or the purchasing memo. For a single model, follow its product link. Manufacturer references remain separate.
 
 ## Data and access
 
-The only remote service declared here is the [Research-Devices Catalog](https://mcp.research-devices.com/). Its registered Claude endpoint is `https://research-devices-catalog.nabe0930-tomonsai.workers.dev/mcp`. The read-only tools `search_devices` and `compare_devices` receive the minimum public product terms, model IDs, language, filters and requested specification fields needed for a lookup. Keep personal data, confidential project details and unpublished results out of queries. The plugin adds no hooks or local storage.
+The only remote service declared here is the [Research-Devices Catalog](https://mcp.research-devices.com/). The read-only tools `search_devices` and `compare_devices` receive the minimum public product terms, model IDs, language, filters and requested specification fields needed for a lookup. Keep personal data, confidential project details and unpublished results out of queries. The plugin adds no hooks or local storage.
 
 Links to Research-Devices product and comparison pages use fixed, non-personal campaign labels so the site can count visits from this plugin. No chat text, account details or unique tracking IDs are added. You can ask for a clean link. The plugin does not open links automatically.
 
